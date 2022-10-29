@@ -1,0 +1,4 @@
+Routing
+According to the official Microsoft documentation available at [https://docs.microsoft.com/aspnet/core/fundamentals/routing](https://docs.microsoft.com/aspnet/core/fundamentals/routing), the following definition is given for routing:
+
+Routing is responsible for matching incoming HTTP requests and dispatching those requests to the app’s executable endpoints. Endpoints are the app’s units of executable request-handling code. Endpoints are defined in the app and configured when the app starts. The endpoint matching process can extract values from the request’s URL and provide those values for request processing. Using endpoint information from the app, routing is also able to generate URLs that map to endpoints.
